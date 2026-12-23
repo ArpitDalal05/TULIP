@@ -52,11 +52,9 @@ npm run tauri dev
 npm run tauri build
 ```
 
-## Repo
+## License
 
-- Name: `TULIP`
-- Visibility: Public
-- License: None (all rights reserved for now)
+No license (all rights reserved for now).
 
 ## Roadmap (high level)
 
@@ -72,3 +70,5 @@ npm run tauri build
 ---
 
 Built to make AI workflows portable, efficient, and calm.
+
+
